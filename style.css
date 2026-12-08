@@ -299,8 +299,10 @@ p:last-child {
 }
 
 .brand-logo img {
-  height: 46px;
+  max-height: 46px;
+  max-width: min(290px, calc(100vw - 104px));
   width: auto;
+  height: auto;
   object-fit: contain;
 }
 
