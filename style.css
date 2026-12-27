@@ -1260,3 +1260,255 @@ p:last-child {
     width: 100%;
   }
 }
+
+
+/* ==========================================================================
+   線上預約 (booking.html) 與 7 頁導覽列平板微調
+   ========================================================================== */
+.booking-card {
+  max-width: 880px;
+  margin-inline: auto;
+  padding: 2.25rem;
+}
+
+.booking-intro {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-bottom: 1.25rem;
+  margin-bottom: 1.75rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.booking-intro h2 {
+  margin-bottom: 0;
+}
+
+.booking-required-hint {
+  margin-bottom: 0;
+  font-size: 0.925rem;
+  color: var(--color-text-muted);
+}
+
+.required-mark {
+  color: #B91C1C;
+  font-weight: 700;
+}
+
+.optional-tag {
+  font-weight: 400;
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+}
+
+.booking-hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.35rem 1.5rem;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.form-field-full {
+  grid-column: 1 / -1;
+}
+
+.form-fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+
+.form-label {
+  font-weight: 700;
+  color: var(--color-primary);
+  font-size: 0.975rem;
+}
+
+.form-control {
+  width: 100%;
+  font-family: inherit;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 0.72rem 0.9rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.form-control:focus {
+  outline: none;
+  background-color: var(--color-surface);
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(235, 191, 45, 0.35);
+}
+
+.form-control.is-invalid {
+  border-color: #B91C1C;
+  background-color: #FEF2F2;
+}
+
+.form-textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.option-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 0.85rem;
+  margin-top: 0.2rem;
+}
+
+.option-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.5rem 0.85rem;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--color-border);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  cursor: pointer;
+  user-select: none;
+  font-size: 0.95rem;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.option-chip:hover {
+  border-color: var(--color-primary);
+}
+
+.option-chip input {
+  accent-color: var(--color-primary);
+  width: 1rem;
+  height: 1rem;
+  margin: 0;
+  cursor: pointer;
+}
+
+.option-chip:has(input:checked) {
+  background-color: var(--color-surface-alt);
+  border-color: var(--color-accent);
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.other-time-wrap {
+  margin-top: 0.45rem;
+  max-width: 440px;
+}
+
+.field-error {
+  margin: 0;
+  min-height: 1.1em;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #B91C1C;
+}
+
+.booking-notice {
+  margin-top: 1.75rem;
+  padding: 1.1rem 1.25rem;
+  background-color: var(--color-surface-alt);
+  border: 1px solid rgba(235, 191, 45, 0.55);
+  border-radius: var(--radius-sm);
+  color: var(--color-primary);
+  font-size: 0.95rem;
+}
+
+.booking-notice p + p {
+  margin-top: 0.35rem;
+}
+
+.form-status {
+  margin-top: 1.25rem;
+  padding: 1rem 1.25rem;
+  border-radius: var(--radius-sm);
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+.form-status.is-success {
+  background-color: #DCFCE7;
+  border: 1px solid #86EFAC;
+  color: #166534;
+}
+
+.form-status.is-error {
+  background-color: #FEF2F2;
+  border: 1px solid #FCA5A5;
+  color: #991B1B;
+}
+
+.booking-actions {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: center;
+}
+
+.booking-submit-btn {
+  min-width: 220px;
+  padding: 0.95rem 2rem;
+  font-size: 1.05rem;
+}
+
+.booking-submit-btn:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+@media (max-width: 1024px) and (min-width: 769px) {
+  .header-inner {
+    gap: 0.65rem;
+  }
+
+  .brand-logo img {
+    max-height: 34px;
+  }
+
+  .nav-list {
+    gap: 0.15rem;
+  }
+
+  .nav-link {
+    padding: 0.45rem 0.45rem;
+    font-size: 0.875rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .booking-card {
+    padding: 1.35rem;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+    gap: 1.1rem;
+  }
+
+  .other-time-wrap {
+    max-width: 100%;
+  }
+
+  .booking-submit-btn {
+    width: 100%;
+  }
+}

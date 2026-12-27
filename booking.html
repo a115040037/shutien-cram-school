@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>線上預約｜臺北市私立書田文理短期補習班</title>
+  <meta name="description" content="線上預約臺北市私立書田文理短期補習班課程諮詢與體驗課程申請，免登入即可填寫資料，由行政人員於營業時段主動聯繫確認。">
+  <link rel="icon" type="image/png" href="img/logo-mark.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <script src="booking.js" defer></script>
+  <link rel="canonical" href="https://a115040037.github.io/shutien-cram-school/booking.html">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="index.html" aria-label="臺北市私立書田文理短期補習班首頁">
+        <img src="img/logo-horizontal.png" alt="臺北市私立書田文理短期補習班 Logo">
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="切換導覽選單">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="primary-nav" class="site-nav" aria-label="主導覽列">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">首頁</a></li>
+          <li><a class="nav-link" href="services.html">服務項目</a></li>
+          <li><a class="nav-link" href="availability.html">可預約時段</a></li>
+          <li><a class="nav-link" href="contact.html">聯絡方式</a></li>
+          <li><a class="nav-link" href="transportation.html">交通資訊</a></li>
+          <li><a class="nav-link" href="our-space.html">教室環境照</a></li>
+          <li><a class="nav-link active" href="booking.html" aria-current="page">線上預約</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container page-header-inner">
+        <div class="page-header-copy">
+          <span class="eyebrow">課程諮詢・體驗課程申請</span>
+          <h1>線上預約</h1>
+          <p>歡迎填寫以下預約資料，送出後將由教室行政人員於營業時段主動與您聯繫確認到班時間。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section booking-section" aria-labelledby="booking-form-heading">
+      <div class="container">
+        <div class="card booking-card">
+          <div class="booking-intro">
+            <h2 id="booking-form-heading">填寫預約申請表</h2>
+            <p class="booking-required-hint"><span class="required-mark" aria-hidden="true">※</span> 為必填欄位</p>
+          </div>
+
+          <form id="bookingForm" class="booking-form" novalidate>
+            <!-- 防垃圾提交隱藏蜜罐欄位（真人使用者不可見） -->
+            <div class="booking-hp" aria-hidden="true">
+              <label for="website">請勿填寫此欄</label>
+              <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="form-grid">
+              <div class="form-field form-field-full">
+                <label class="form-label" for="requestType">
+                  <span class="required-mark" aria-hidden="true">※</span> 需求項目
+                </label>
+                <select class="form-control" id="requestType" name="requestType" required>
+                  <option value="">請選擇</option>
+                  <option value="課程諮詢">課程諮詢</option>
+                  <option value="體驗課程申請">體驗課程申請</option>
+                </select>
+                <p class="field-error" id="requestTypeError" aria-live="polite"></p>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="parentName">
+                  <span class="required-mark" aria-hidden="true">※</span> 您的姓名
+                </label>
+                <input class="form-control" type="text" id="parentName" name="parentName" maxlength="50" autocomplete="name" placeholder="請輸入家長稱呼或姓名" required>
+                <p class="field-error" id="parentNameError" aria-live="polite"></p>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="studentName">
+                  <span class="required-mark" aria-hidden="true">※</span> 學生姓名
+                </label>
+                <input class="form-control" type="text" id="studentName" name="studentName" maxlength="50" placeholder="請輸入學生姓名" required>
+                <p class="field-error" id="studentNameError" aria-live="polite"></p>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="studentGrade">
+                  <span class="required-mark" aria-hidden="true">※</span> 學生年級
+                </label>
+                <select class="form-control" id="studentGrade" name="studentGrade" required>
+                  <option value="">請選擇</option>
+                  <option value="國小1年級">國小1年級</option>
+                  <option value="國小2年級">國小2年級</option>
+                  <option value="國小3年級">國小3年級</option>
+                  <option value="國小4年級">國小4年級</option>
+                  <option value="國小5年級">國小5年級</option>
+                  <option value="國小6年級">國小6年級</option>
+                  <option value="國中一年級">國中一年級</option>
+                  <option value="國中二年級">國中二年級</option>
+                  <option value="國中三年級">國中三年級</option>
+                  <option value="高中一年級">高中一年級</option>
+                  <option value="高中二年級">高中二年級</option>
+                  <option value="高中三年級">高中三年級</option>
+                </select>
+                <p class="field-error" id="studentGradeError" aria-live="polite"></p>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="subjectNeed">
+                  <span class="required-mark" aria-hidden="true">※</span> 科目需求
+                </label>
+                <input class="form-control" type="text" id="subjectNeed" name="subjectNeed" maxlength="100" placeholder="例如：數學、英文、全科" required>
+                <p class="field-error" id="subjectNeedError" aria-live="polite"></p>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="phone">
+                  <span class="required-mark" aria-hidden="true">※</span> 電話號碼
+                </label>
+                <input class="form-control" type="tel" id="phone" name="phone" maxlength="20" autocomplete="tel" placeholder="例如：0912-345-678 或 02-2509-0612" required>
+                <p class="field-error" id="phoneError" aria-live="polite"></p>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="email">
+                  <span class="required-mark" aria-hidden="true">※</span> E-mail
+                </label>
+                <input class="form-control" type="email" id="email" name="email" maxlength="120" autocomplete="email" placeholder="example@email.com" required>
+                <p class="field-error" id="emailError" aria-live="polite"></p>
+              </div>
+
+              <fieldset class="form-field form-field-full form-fieldset">
+                <legend class="form-label">方便聯繫時間 <span class="optional-tag">（選填）</span></legend>
+                <div class="option-list">
+                  <label class="option-chip">
+                    <input type="checkbox" name="contactTime" value="14時">
+                    <span>14時</span>
+                  </label>
+                  <label class="option-chip">
+                    <input type="checkbox" name="contactTime" value="15時">
+                    <span>15時</span>
+                  </label>
+                  <label class="option-chip">
+                    <input type="checkbox" name="contactTime" value="16時">
+                    <span>16時</span>
+                  </label>
+                  <label class="option-chip">
+                    <input type="checkbox" name="contactTime" value="17時">
+                    <span>17時</span>
+                  </label>
+                  <label class="option-chip">
+                    <input type="checkbox" name="contactTime" value="18時">
+                    <span>18時</span>
+                  </label>
+                  <label class="option-chip">
+                    <input type="checkbox" name="contactTime" value="19時">
+                    <span>19時</span>
+                  </label>
+                  <label class="option-chip">
+                    <input type="checkbox" name="contactTime" value="20時">
+                    <span>20時</span>
+                  </label>
+                  <label class="option-chip">
+                    <input type="checkbox" id="contactTimeOtherCheck" name="contactTime" value="其他">
+                    <span>其他</span>
+                  </label>
+                </div>
+                <div class="other-time-wrap" id="contactTimeOtherWrap">
+                  <label class="sr-only" for="contactTimeOther">請填寫其他方便聯繫時間</label>
+                  <input class="form-control" type="text" id="contactTimeOther" name="contactTimeOther" maxlength="100" placeholder="若選擇「其他」，請自行填寫方便聯繫時間">
+                </div>
+                <p class="field-error" id="contactTimeError" aria-live="polite"></p>
+              </fieldset>
+
+              <fieldset class="form-field form-field-full form-fieldset">
+                <legend class="form-label">
+                  <span class="required-mark" aria-hidden="true">※</span> 如何得知書田文理
+                </legend>
+                <div class="option-list">
+                  <label class="option-chip">
+                    <input type="radio" name="referralSource" value="網路搜尋" required>
+                    <span>網路搜尋</span>
+                  </label>
+                  <label class="option-chip">
+                    <input type="radio" name="referralSource" value="路過教室" required>
+                    <span>路過教室</span>
+                  </label>
+                  <label class="option-chip">
+                    <input type="radio" name="referralSource" value="DM" required>
+                    <span>DM</span>
+                  </label>
+                  <label class="option-chip">
+                    <input type="radio" name="referralSource" value="朋友介紹" required>
+                    <span>朋友介紹</span>
+                  </label>
+                  <label class="option-chip">
+                    <input type="radio" name="referralSource" value="Line" required>
+                    <span>Line</span>
+                  </label>
+                  <label class="option-chip">
+                    <input type="radio" name="referralSource" value="其他" required>
+                    <span>其他</span>
+                  </label>
+                </div>
+                <p class="field-error" id="referralSourceError" aria-live="polite"></p>
+              </fieldset>
+
+              <div class="form-field form-field-full">
+                <label class="form-label" for="notes">您的任何問題或建議可填寫在此欄 <span class="optional-tag">（選填）</span></label>
+                <textarea class="form-control form-textarea" id="notes" name="notes" rows="5" maxlength="1000" placeholder="歡迎填寫孩子的學習狀況、希望了解的方向或其他備註"></textarea>
+                <p class="field-error" id="notesError" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div class="booking-notice">
+              <p>非常感謝您的填寫，請您再次確認所提供的資訊是否正確。</p>
+              <p>我們保證您所提交的資訊是安全的，僅作為該教室課程安排之用。</p>
+            </div>
+
+            <div id="formStatus" class="form-status" role="status" aria-live="polite" hidden></div>
+
+            <div class="booking-actions">
+              <button type="submit" id="submitBtn" class="btn btn-primary booking-submit-btn">→ 確認送出</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo-badge">
+            <img src="img/logo-footer.png" alt="臺北市私立書田文理短期補習班圓形徽章 Logo">
+          </div>
+          <div>
+            <p class="footer-title">臺北市私立書田文理短期補習班</p>
+            <p>ShuTien Cram School. Unceasing diligence, lifelong learning.</p>
+            <p>國小・國中・高中 1對1 / 1對2 個別教學</p>
+          </div>
+        </div>
+        <div>
+          <p class="footer-heading">網站導覽</p>
+          <ul class="footer-links">
+            <li><a href="index.html">首頁</a></li>
+            <li><a href="services.html">服務項目</a></li>
+            <li><a href="availability.html">可預約時段</a></li>
+            <li><a href="contact.html">聯絡方式</a></li>
+            <li><a href="transportation.html">交通資訊</a></li>
+            <li><a href="our-space.html">教室環境照</a></li>
+            <li><a href="booking.html">線上預約</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-heading">教室資訊</p>
+          <ul class="footer-contact">
+            <li>電話：<a href="tel:02-2509-0612">(02)-2509-0612</a></li>
+            <li>官方 LINE：<a href="https://line.me/R/ti/p/@027lbyhr" target="_blank" rel="noopener noreferrer">@027lbyhr</a></li>
+            <li>週一至五 13:00–22:00｜週六日 09:00–18:00</li>
+            <li>104 臺北市中山區長春路 221 號 1 樓</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 臺北市私立書田文理短期補習班</span>
+        <span>四時不懈，學習不止</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-sticky-cta" aria-label="快速聯絡方式">
+    <a class="btn btn-primary" href="tel:02-2509-0612">立即來電 (02)-2509-0612</a>
+    <a class="btn btn-secondary" href="https://line.me/R/ti/p/@027lbyhr" target="_blank" rel="noopener noreferrer">官方 LINE</a>
+  </div>
+</body>
+</html>
